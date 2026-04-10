@@ -1,0 +1,14 @@
+/* Personalización de la transición del carrusel */
+#carousel {
+    display: flex;
+    will-change: transform;
+}
+
+/* Ajustes de tipografía para parecerse más a la imagen */
+body {
+    letter-spacing: -0.01em;
+}
+
+h2 {
+    letter-spacing: 0.05em;
+}
